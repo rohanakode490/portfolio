@@ -190,7 +190,14 @@ export default function OpenSource() {
     }, [localQuery, preparedContributions]);
 
     return (
-        <div className="space-y-6 mt-4">
+        <div className="space-y-6">
+            <div className="mb-6">
+                <h2 className="text-3xl font-bold text-foreground">Open-Source Contributions</h2>
+                <p className="text-sm text-muted-foreground mt-1">
+                    Giving back to developer tools, low-latency libraries, and the community.
+                </p>
+            </div>
+
             <div className="relative group">
                 <LuSearch className="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground group-focus-within:text-primary transition-colors w-4 h-4" />
                 <Input
